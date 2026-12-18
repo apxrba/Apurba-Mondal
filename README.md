@@ -3,7 +3,7 @@
 ## About Me
 
 BBA (Hons), 1st Year, SEC-B student at Bhawanipur Global Campus.
-MBTI: INTJ | Enneagram: 3w4
+MBTI: INTJ. Enneagram: 3w4
 
 ## Education
 
