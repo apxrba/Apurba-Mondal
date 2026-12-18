@@ -19,6 +19,10 @@ BBA (Hons), SEC-B, 1st Semester student at Bhawanipur Global Campus
 5. Basic of Mathematics
 6. Data Visualisation - IBM
 
+## Project
+
+Google Colab Link: https://colab.research.google.com/drive/1ryw1AAZgLj9fZifAkcAu9H66ssAR6QyW?usp=sharing
+
 ## Contact
 
 Outlook: apurbamondal.26@bhawanipurglobal.edu.in
