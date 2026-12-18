@@ -1,6 +1,9 @@
 # Apurba Mondal
 
-BBA (Hons), SEC-B, 1st Semester student at Bhawanipur Global Campus
+## About Me
+
+BBA (Hons), 1st Year, SEC-B student at Bhawanipur Global Campus.
+MBTI: INTJ | Enneagram: 3w4
 
 ## Education
 
@@ -26,3 +29,4 @@ Google Colab Link: https://colab.research.google.com/drive/1ryw1AAZgLj9fZifAkcAu
 ## Contact
 
 Outlook: apurbamondal.26@bhawanipurglobal.edu.in
+LinkedIn: https://www.linkedin.com/in/apxrba
