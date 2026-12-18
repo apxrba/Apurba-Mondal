@@ -28,5 +28,5 @@ Google Colab Link: https://colab.research.google.com/drive/1ryw1AAZgLj9fZifAkcAu
 
 ## Contact
 
-Outlook: apurbamondal.26@bhawanipurglobal.edu.in
-LinkedIn: https://www.linkedin.com/in/apxrba
+#### Outlook: apurbamondal.26@bhawanipurglobal.edu.in
+#### LinkedIn: https://www.linkedin.com/in/apxrba
