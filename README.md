@@ -1,6 +1,6 @@
 # Apurba Mondal
 
-BBA (Hons), SEC-B student at Bhawanipur Global Campus
+BBA (Hons), SEC-B, 1st Semester student at Bhawanipur Global Campus
 
 ## Education
 
